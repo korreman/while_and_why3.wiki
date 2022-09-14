@@ -82,3 +82,21 @@ Can also have a variant?
 
 `any x` evaluates _non-deterministically_ to
 any value satisfying its constraints.
+
+
+## MLCFG
+
+MLCFG is an extension to WhyML
+that allows you to define functions as control flow graphs.
+It requires declarations of mutable variables up-front,
+and then lets you define many labelled code blocks,
+each of which terminates with one of:
+
+- A `goto LABEL`
+- A `switch`, that is,
+  a case expression that matches patterns to different terminators.
+- A `return` statement.
+- An `absurd` statement, ie. a panic/abort.
+
+Note: Such a CFG representation may be practical in the future
+when it comes to proving properties of eBPF programs.
