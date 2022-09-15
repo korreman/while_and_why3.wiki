@@ -16,8 +16,26 @@ Recycled from previous week:
 
 - Write some proofs in WhyML.
 - Look into the internal language.
-- Do small writeups for all resources in scratchpad.
+  Orient this towards making a plugin!
+- Do small writeups for all resources in scratchpad. (Lower priority)
 
 New goals:
 
-- Make a draft of the While-language.
+- Make a draft of the While-language (Ken: What is a draft?).
+
+## Meeting
+
+Terminology: Logic -> Meta language -> Object language
+
+Make a page of tasks/action items.
+This is also about fleshing out the various goals.
+Include:
+
+- Write-ups: What is a Why3 plugin, and how to write one?
+- Writing some proofs:
+    - WhyML, MLCFG, and microC/microPython.
+    - CLI and IDE.
+
+Other group doing a similar project,
+Ken sees it as a re-make/update of Weakest Precondition Calculus.
+
