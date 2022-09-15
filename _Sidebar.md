@@ -1,5 +1,5 @@
-- [Actionables](Actionables.md)
+- [Actionables](https://github.com/korreman/while_and_why3/wiki/Actionables.md)
 - Journal
-    - [Week 1](journal/week1.md)
-    - [Week 2](journal/week2.md)
-- [Scratchpad](scratchpad.md)
+    - [Week 1](https://github.com/korreman/while_and_why3/wiki/journal/week1.md)
+    - [Week 2](https://github.com/korreman/while_and_why3/wiki/journal/week2.md)
+- [Scratchpad](https://github.com/korreman/while_and_why3/wiki/scratchpad.md)
