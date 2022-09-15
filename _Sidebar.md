@@ -1,0 +1,5 @@
+- [Actionables](Actionables.md)
+- Journal
+    - [Week 1](journal/week1.md)
+    - [Week 2](journal/week2.md)
+- [Scratchpad](scratchpad.md)
