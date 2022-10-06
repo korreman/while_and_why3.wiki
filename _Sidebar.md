@@ -2,4 +2,5 @@
 - Journal
     - [Week 1](https://github.com/korreman/while_and_why3/wiki/week1)
     - [Week 2](https://github.com/korreman/while_and_why3/wiki/week2)
+    - [Week 5](https://github.com/korreman/while_and_why3/wiki/week5)
 - [Scratchpad](https://github.com/korreman/while_and_why3/wiki/scratchpad)
